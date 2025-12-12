@@ -1,5 +1,5 @@
 # Ecom-Express-Ecommerce-Dashboard
-<h>1Power BI Dashboard</h1>
+<h1>Power BI Dashboard</h1>
 
 <h2>📌 Project Overview</h2>
 
